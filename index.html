@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Макаронная лавка в Караколе. Вкусные макаронс, десерты и сладкие подарки.">
+    <title>MACARON LAB — Макаронная лавка | Каракол</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement">
+        <span>🍬</span> Маленькие сладости — большое удовольствие!
+        <span>🍓</span>
+    </div>
+
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">M</span>
+                <span class="logo-text">
+                    MACARON
+                    <small>LAB • KARAKOL</small>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#home">Главная</a>
+                <a href="#catalog">Ассортимент</a>
+                <a href="#about">О нас</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-button" id="openCart">
+                    <span>🛍️</span>
+                    <span class="cart-label">Корзина</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span>✦</span> СЛАДКИЙ МИР MACARON
+                    </div>
+
+                    <h1>
+                        Маленькое
+                        <span>счастье</span>
+                        в каждом кусочке!
+                    </h1>
+
+                    <p>
+                        Открой для себя удивительный мир нежных
+                        макаронс и сладких удовольствий.
+                        Выбирай любимые вкусы в нашей лавке!
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#catalog" class="btn btn-primary">
+                            Смотреть ассортимент <span>→</span>
+                        </a>
+
+                        <a href="#contacts" class="btn btn-outline">
+                            Где нас найти?
+                        </a>
+                    </div>
+
+                    <div class="hero-features">
+                        <div>
+                            <strong>🍓</strong>
+                            <span>Яркие вкусы</span>
+                        </div>
+                        <div>
+                            <strong>🎁</strong>
+                            <span>Красивые подарки</span>
+                        </div>
+                        <div>
+                            <strong>💗</strong>
+                            <span>Сладкое настроение</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-circle"></div>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=1000"
+                        alt="Разноцветные макаронс"
+                    >
+
+                    <div class="floating-card floating-top">
+                        <span>🍒</span>
+                        <div>
+                            <strong>Sweet moments</strong>
+                            <small>Каждый день!</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-bottom">
+                        <span>💖</span>
+                        <div>
+                            <strong>Made with love</strong>
+                            <small>Для сладкоежек</small>
+                        </div>
+                    </div>
+
+                    <span class="decor decor-one">✦</span>
+                    <span class="decor decor-two">✿</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ADVANTAGES -->
+        <section class="advantages">
+            <div class="container advantages-grid">
+
+                <div class="advantage">
+                    <span>🍬</span>
+                    <div>
+                        <strong>Вкусное разнообразие</strong>
+                        <p>Разные сладости на выбор</p>
+                    </div>
+                </div>
+
+                <div class="advantage">
+                    <span>🎀</span>
+                    <div>
+                        <strong>Для подарков</strong>
+                        <p>Красивое оформление</p>
+                    </div>
+                </div>
+
+                <div class="advantage">
+                    <span>📍</span>
+                    <div>
+                        <strong>В самом Караколе</strong>
+                        <p>Удобно найти нас</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATALOG -->
+        <section class="catalog section" id="catalog">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label">НАШИ СЛАДОСТИ</span>
+                        <h2>Выбери свой <span>вкус!</span></h2>
+                        <p>Найди любимые сладости и добавь их в корзину.</p>
+                    </div>
+
+                    <div class="catalog-search">
+                        <span>⌕</span>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Найти сладость..."
+                        >
+                    </div>
+                </div>
+
+                <div class="categories" id="categories">
+                    <button class="category active" data-category="all">Все товары</button>
+                    <button class="category" data-category="macarons">Макаронс</button>
+                    <button class="category" data-category="sets">Наборы</button>
+                    <button class="category" data-category="desserts">Десерты</button>
+                    <button class="category" data-category="gifts">Подарки</button>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                    <!-- Товары добавляются через JavaScript -->
+                </div>
+
+                <div class="catalog-note">
+                    <span>💡</span>
+                    <p>
+                        Ассортимент и цены на сайте демонстрационные.
+                        Уточняйте наличие и актуальную стоимость у магазина.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROMO -->
+        <section class="promo">
+            <div class="container promo-content">
+                <div>
+                    <span class="promo-label">A LITTLE BIT OF HAPPINESS</span>
+                    <h2>Подари себе<br>что-нибудь сладкое!</h2>
+                    <p>Выбирай любимые сладости и создавай своё настроение.</p>
+                    <a href="#catalog" class="btn btn-white">Выбрать сладости →</a>
+                </div>
+
+                <div class="promo-emoji">🍓🍬🍒</div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1558326567-98ae2405596b?w=900"
+                        alt="Красивые сладости"
+                    >
+                    <div class="about-sticker">
+                        <span>💗</span>
+                        <strong>Sweet<br>Love</strong>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-label">О НАШЕЙ ЛАВКЕ</span>
+                    <h2>Место, где живёт <span>сладость!</span></h2>
+
+                    <p>
+                        «Макаронная лавка» — место для тех,
+                        кто любит красивые и вкусные сладости.
+                        Здесь можно выбрать лакомства для себя,
+                        близких и особенных моментов.
+                    </p>
+
+                    <p>
+                        Заглядывай к нам в Караколе и выбирай
+                        то, что поднимет тебе настроение!
+                    </p>
+
+                    <a href="#contacts" class="text-link">
+                        Найти нашу лавку <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACTS -->
+        
+<!-- CONTACTS -->
+<section class="contacts section" id="contacts">
+    <div class="container">
+
+        <div class="section-heading centered">
+            <span class="section-label">МЫ ЖДЁМ ТЕБЯ</span>
+            <h2>Как нас <span>найти?</span></h2>
+            <p>Заглядывай за любимыми сладостями!</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h3>Наш адрес</h3>
+                        <p>г. Каракол, ул. Токтогула, 261</p>
+                        <a
+                            href="https://2gis.kg/karakol/search/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B0%D0%B2%D0%BA%D0%B0"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Открыть в 2GIS →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">🕒</div>
+                    <div>
+                        <h3>Время работы</h3>
+                        <p>Ежедневно</p>
+                        <strong>08:00 – 24:00</strong>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <h3>Телефон</h3>
+                        <p>+996 709 50-90-00</p>
+                        <a href="tel:+996709509000">
+                            Позвонить в магазин →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="social-contacts">
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-link instagram-link">
+                        <span>📷</span> Instagram
+                    </a>
+
+                    <a href="https://wa.me/996709509000"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-link whatsapp-link">
+                        <span>◉</span> WhatsApp
+                    </a>
+
+                </div>
+
+                <a
+                    href="https://2gis.kg/karakol/search/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B0%D0%B2%D0%BA%D0%B0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary map-button"
+                >
+                    📍 Построить маршрут в 2GIS
+                </a>
+
+            </div>
+
+            <!-- Вместо неработающего iframe -->
+            <div class="map-container map-card">
+
+                <div class="map-decoration">
+                    <span class="map-pin">📍</span>
+
+                    <div class="map-shop-card">
+                        <span class="map-shop-icon">🍬</span>
+
+                        <h3>Макаронная лавка</h3>
+
+                        <p>Улица Токтогула, 261</p>
+
+                        <p>Каракол, Кыргызстан</p>
+
+                        <span class="map-rating">
+                            ★★★★★ 4.9
+                        </span>
+                    </div>
+
+                    <div class="map-road road-one"></div>
+                    <div class="map-road road-two"></div>
+                    <div class="map-road road-three"></div>
+
+                </div>
+
+                <div class="map-caption">
+                    📍 Макаронная лавка • Каракол
+                </div>
+
+                <a
+                    href="https://2gis.kg/karakol/search/%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BB%D0%B0%D0%B2%D0%BA%D0%B0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-open-button"
+                >
+                    Открыть настоящую карту 2GIS →
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span class="logo-text">
+                    MACARON
+                    <small>LAB • KARAKOL</small>
+                </span>
+            </a>
+
+            <p>Маленькое счастье в каждом кусочке! 💗</p>
+
+            <div class="footer-links">
+                <a href="#home">Главная</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+
+            <div class="copyright">
+                © 2026 MACARON LAB. Каракол.
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- CART SIDEBAR -->
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+            <div>
+                <span class="section-label">ВАШ ВЫБОР</span>
+                <h2>Корзина 🛍️</h2>
+            </div>
+
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+        </div>
+
+        <div class="cart-empty" id="cartEmpty">
+            <span>🛍️</span>
+            <h3>Пока здесь пусто</h3>
+            <p>Добавь что-нибудь вкусное из нашего каталога!</p>
+            <button class="btn btn-primary" id="continueShopping">
+                Перейти к покупкам
+            </button>
+        </div>
+
+        <div class="cart-footer" id="cartFooter">
+
+            <div class="cart-total">
+                <span>Итого:</span>
+                <strong id="cartTotal">0 сом</strong>
+            </div>
+
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+                Оформить заказ →
+            </button>
+
+            <p class="cart-hint">
+                Перед покупкой уточните наличие и доставку у магазина.
+            </p>
+        </div>
+
+    </aside>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="checkout-modal">
+
+            <button class="modal-close" id="closeModal">×</button>
+
+            <span class="section-label">ПОСЛЕДНИЙ ШАГ</span>
+            <h2>Оформление заказа 💗</h2>
+            <p>Заполни данные, чтобы подготовить заказ.</p>
+
+            <form id="checkoutForm">
+
+                <label for="customerName">Ваше имя</label>
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Например, Айжан"
+                    required
+                >
+
+                <label for="customerPhone">Номер телефона</label>
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="+996 700 000 000"
+                    required
+                >
+
+                <label for="deliveryType">Получение заказа</label>
+                <select id="deliveryType" required>
+                    <option value="Самовывоз">Самовывоз</option>
+                    <option value="Доставка">Доставка</option>
+                </select>
+
+                <label for="customerAddress">Адрес доставки (если нужен)</label>
+                <input
+                    type="text"
+                    id="customerAddress"
+                    placeholder="Ваш адрес"
+                >
+
+                <label for="customerComment">Комментарий</label>
+                <textarea
+                    id="customerComment"
+                    placeholder="Пожелания к заказу..."
+                    rows="3"
+                ></textarea>
+
+                <div class="modal-total">
+                    <span>Сумма заказа:</span>
+                    <strong id="modalTotal">0 сом</strong>
+                </div>
+
+                <button type="submit" class="btn btn-primary checkout-submit">
+                    Подготовить заказ →
+                </button>
+
+                <p class="form-hint">
+                    Заказ будет подготовлен для отправки магазину.
+                </p>
+
+            </form>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
